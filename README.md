@@ -324,6 +324,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [1254-number-of-closed-islands](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/1267-count-servers-that-communicate) |
+| [2076-process-restricted-friend-requests](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/2076-process-restricted-friend-requests) |
 | [2092-find-all-people-with-secret](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/2092-find-all-people-with-secret) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -460,6 +461,7 @@
 ## Graph Theory
 |  |
 | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/2076-process-restricted-friend-requests) |
 | [2092-find-all-people-with-secret](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/2092-find-all-people-with-secret) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Design
