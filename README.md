@@ -61,6 +61,7 @@
 | [0035-search-insert-position](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0036-valid-sudoku) |
 | [0042-trapping-rain-water](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
@@ -246,6 +247,7 @@
 | ------- |
 | [0010-regular-expression-matching](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0010-regular-expression-matching) |
 | [0042-trapping-rain-water](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0115-distinct-subsequences](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0115-distinct-subsequences) |
 | [0152-maximum-product-subarray](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0152-maximum-product-subarray) |
 | [0940-distinct-subsequences-ii](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0940-distinct-subsequences-ii) |
@@ -406,6 +408,7 @@
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0023-merge-k-sorted-lists](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0023-merge-k-sorted-lists) |
+| [0053-maximum-subarray](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Geometry
 |  |
