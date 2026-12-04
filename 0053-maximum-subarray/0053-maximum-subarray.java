@@ -9,6 +9,7 @@ class Solution {
             bestEnding = Math.max(value1, value2);
             ans = Math.max(ans, bestEnding);
         }
+        System.gc();
         return ans;
     }
 }
