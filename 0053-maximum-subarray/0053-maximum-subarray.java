@@ -1,15 +1,24 @@
 class Solution {
-    public int maxSubArray(int[] arr) {
-        int n = arr.length;
-        int bestEnding = arr[0];
-        int ans = arr[0];
-        for (int i = 1; i < n; i++) {
-            int value1 = bestEnding + arr[i];
-            int value2 = arr[i];
-            bestEnding = Math.max(value1, value2);
-            ans = Math.max(ans, bestEnding);
+    public int maxSubArray(int[] nums) {
+        int maxSum = nums[0];
+        int currSum = nums[0];
+        int start = 0, ansStart = 0, ansEnd = 0;
+
+        for (int i = 1; i < nums.length; i++) {
+            if (currSum < 0) {
+                currSum = nums[i];
+                start = i;
+            } else {
+                currSum += nums[i];
+            }
+
+            if (currSum > maxSum) {
+                maxSum = currSum;
+                ansStart = start;
+                ansEnd = i;
+            }
         }
-        System.gc();
-        return ans;
+        return maxSum;
+       
     }
 }
