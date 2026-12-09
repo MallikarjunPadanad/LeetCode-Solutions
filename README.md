@@ -158,6 +158,7 @@
 | ------- |
 | [0016-3sum-closest](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0016-3sum-closest) |
 | [0217-contains-duplicate](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
+| [0295-find-median-from-data-stream](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0295-find-median-from-data-stream) |
 | [0349-intersection-of-two-arrays](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0414-third-maximum-number) |
@@ -207,6 +208,7 @@
 | [0202-happy-number](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0283-move-zeroes) |
+| [0295-find-median-from-data-stream](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0295-find-median-from-data-stream) |
 | [0349-intersection-of-two-arrays](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0876-middle-of-the-linked-list) |
@@ -501,6 +503,7 @@
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0146-lru-cache) |
+| [0295-find-median-from-data-stream](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0295-find-median-from-data-stream) |
 | [0460-lfu-cache](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0460-lfu-cache) |
 | [0707-design-linked-list](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0707-design-linked-list) |
 ## Doubly-Linked List
@@ -534,6 +537,7 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0023-merge-k-sorted-lists) |
+| [0295-find-median-from-data-stream](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0295-find-median-from-data-stream) |
 | [1046-last-stone-weight](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/1046-last-stone-weight) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/1882-process-tasks-using-servers) |
@@ -608,4 +612,8 @@
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## Data Stream
+|  |
+| ------- |
+| [0295-find-median-from-data-stream](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0295-find-median-from-data-stream) |
 <!---LeetCode Topics End-->
