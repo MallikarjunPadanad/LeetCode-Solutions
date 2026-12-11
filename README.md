@@ -78,6 +78,7 @@
 | [0414-third-maximum-number](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0414-third-maximum-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0704-binary-search](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0724-find-pivot-index) |
 | [0835-image-overlap](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0835-image-overlap) |
@@ -265,6 +266,7 @@
 | [0053-maximum-subarray](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0115-distinct-subsequences](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0115-distinct-subsequences) |
 | [0152-maximum-product-subarray](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0152-maximum-product-subarray) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0940-distinct-subsequences-ii](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0940-distinct-subsequences-ii) |
 | [1031-maximum-sum-of-two-non-overlapping-subarrays](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/1031-maximum-sum-of-two-non-overlapping-subarrays) |
 | [1137-n-th-tribonacci-number](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/1137-n-th-tribonacci-number) |
@@ -393,6 +395,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -454,6 +457,7 @@
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [1096-brace-expansion-ii](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/1096-brace-expansion-ii) |
 ## Stack
 |  |
@@ -621,5 +625,10 @@
 ## Memoization
 |  |
 | ------- |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [1137-n-th-tribonacci-number](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/1137-n-th-tribonacci-number) |
+## Bitmask
+|  |
+| ------- |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0698-partition-to-k-equal-sum-subsets) |
 <!---LeetCode Topics End-->
