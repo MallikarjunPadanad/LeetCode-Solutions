@@ -10,6 +10,7 @@
 | [0050-powx-n](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0319-bulb-switcher](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -280,6 +281,7 @@
 | [0010-regular-expression-matching](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0010-regular-expression-matching) |
 | [0042-trapping-rain-water](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0115-distinct-subsequences](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0115-distinct-subsequences) |
 | [0152-maximum-product-subarray](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0152-maximum-product-subarray) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0698-partition-to-k-equal-sum-subsets) |
@@ -651,6 +653,7 @@
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [1137-n-th-tribonacci-number](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/1137-n-th-tribonacci-number) |
 ## Bitmask
