@@ -1,32 +1,59 @@
 class Solution {
+    private int[] memo = new int[1 << 22];
+
+    private int solve(int mask, int n, int[] indegree, int[][] adj, int[] score) {
+        if (mask == (1 << n) - 1)
+            return 0;
+
+        if (memo[mask] != -1)
+            return memo[mask];
+
+        int pos = Integer.bitCount(mask) + 1;
+        int best = 0;
+
+        for (int i = 0; i < n; i++) {
+            if ((mask & (1 << i)) != 0) // ith node is already visited
+                continue;
+
+            if (indegree[i] != 0) // Parents are pending to be visited
+                continue;
+
+            int[] children = adj[i];
+
+            for (int child : children)
+                indegree[child]--;
+
+            best = Math.max(best, score[i] * pos + solve(mask | (1 << i), n, indegree, adj, score));
+
+            for (int child : children)
+                indegree[child]++;
+        }
+
+        return memo[mask] = best;
+    }
+
     public int maxProfit(int n, int[][] edges, int[] score) {
-        if (edges.length == 0) {
-            Arrays.sort(score);
-            int total = 0;
-            for (int i = 0; i < n; i++) total += (i + 1) * score[i];
-            return total;
+        int[] outDeg = new int[n];
+        int[] indegree = new int[n];
+
+        for (int[] edge : edges) {
+            outDeg[edge[0]]++;
+            indegree[edge[1]]++;
         }
 
-        int[] pre = new int[n];
-        for (int[] e : edges) pre[e[1]] |= 1 << e[0];
+        int[][] adj = new int[n][];
+        for (int i = 0; i < n; i++)
+            adj[i] = new int[outDeg[i]];
 
-        int full = (1 << n) - 1;
-        int[] dp = new int[1 << n];
-        Arrays.fill(dp, -1);
-        dp[0] = 0;
-
-        for (int mask = 0; mask < full; mask++) {
-            if (dp[mask] < 0) continue;
-            int pos = Integer.bitCount(mask) + 1;
-
-            for (int rest = full ^ mask; rest != 0; rest &= rest - 1) {
-                int v = Integer.numberOfTrailingZeros(rest);
-                if ((mask & pre[v]) != pre[v]) continue;
-
-                int next = mask | (1 << v);
-                dp[next] = Math.max(dp[next], dp[mask] + pos * score[v]);
-            }
+        int[] fill = new int[n];
+        for (int[] edge : edges) {
+            int u = edge[0];
+            int v = edge[1];
+            adj[u][fill[u]++] = v;
         }
-        return dp[full];
+
+        Arrays.fill(memo, -1);
+
+        return solve(0, n, indegree, adj, score);
     }
 }
