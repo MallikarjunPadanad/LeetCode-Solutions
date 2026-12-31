@@ -534,6 +534,7 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/2076-process-restricted-friend-requests) |
 | [2092-find-all-people-with-secret](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/2092-find-all-people-with-secret) |
 | [2097-valid-arrangement-of-pairs](https://github.com/MallikarjunPadanad/LeetCode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
